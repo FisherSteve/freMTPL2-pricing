@@ -22,4 +22,4 @@ python scripts/execute_notebook.py notebooks/04_frequency_models.ipynb
 
 Der Befehl verwendet einen frischen Kernel des aufrufenden Interpreters und schreibt die Ausgaben bei Erfolg an den regulären Notebookpfad. Optional schreibt `--output data/notebooks/04_frequency_models.executed.ipynb` eine lokale Kopie. Die [Reproduktion](../docs/reproduktion.md) beschreibt getrennt, wie die statistischen Ergebnisse berechnet wurden.
 
-[legacy/](legacy/) enthält die erste Projektfassung mit ihren ursprünglichen Ausgaben und Datenpfaden.
+Die erste Projektfassung mit ihren ursprünglichen Ausgaben und Datenpfaden bleibt in der Git-Historie nachvollziehbar. Die überholten Notebooks gehören nicht zum aktuellen Projektstand; die frühere Exploration bleibt eine dokumentierte Grenze der Validierung.

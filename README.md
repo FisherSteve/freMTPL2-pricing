@@ -32,6 +32,9 @@ Der Bestand stammt ungefähr aus den Jahren 2011–2013. Die Beträge enthalten 
 - [Begleitpaper als PDF](paper/begleitpaper.pdf) · [LaTeX-Quellen und Literatur](paper/README.md)
 - [Hauptvortrag als PDF](slides/hauptvortrag.pdf) · [Backups](slides/backup.pdf) · [Sprechernotizen](slides/sprechernotizen.md)
 - [Ergebnisse reproduzieren und Herkunft prüfen](docs/reproduktion.md)
-- [Frühere Notebooks](notebooks/legacy/) · [Historische Modellgrafiken](figures/README.md) · [Historische EDA-Grafiken](reports/figs/README.md)
+
+Die überholten Notebooks, Hilfsmodule und Abbildungen wurden aus dem aktuellen Projektstand entfernt. Die frühere Exploration bleibt in der Git-Historie und als Grenze der Validierung dokumentiert.
+
+Lokale Python-Umgebungen, Daten, Planungsunterlagen und Zugangsdaten sind über `.gitignore` ausgeschlossen. Zur Weitergabe einen Git-Clone oder ein Archiv der versionierten Dateien verwenden.
 
 C. Dutang und A. Charpentier (2026), *CASdatasets: Insurance datasets*. [DOI 10.57745/P0KHAG](https://doi.org/10.57745/P0KHAG). Der [Datenvertrag](config/data_contract.json) und das [Quellenmanifest](reports/s0/source_manifest.json) dokumentieren Einheiten, Versionen und Nutzungsangaben. Der Projektcode steht unter [MIT](LICENSE). Für CASdatasets gelten die [Lizenzangaben der Quelle](https://github.com/dutangc/CASdatasets/blob/227fb56b8734bdb7c0327a41180e01d2ddaeaf26/DESCRIPTION).
