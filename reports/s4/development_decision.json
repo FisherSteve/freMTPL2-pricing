@@ -9,7 +9,7 @@
   "next_gate": "S5: Schadenhöhe und reine Risikoprämie; gemeinsame Evaluation erst nach gesperrter Entwicklungsentscheidung.",
   "rationale": "Gemeinsame OOF-Deviance bestimmt empirisches Minimum. Falten, Segmentkalibrierung, bedingte Bootstrap-Differenzen und Rechenaufwand sind zusammen zu lesen; verbleibende Exponierungsabweichungen begrenzen jede Tarifaussage.",
   "rule": "Minimum der gepoolten OOF-Exponierungsdeviance; innerhalb 0,5 Prozent kann ein stabileres einfacheres Modell vorgezogen werden. Diagnostik, Falten und feste Vorhersageunsicherheit begründen die Entscheidung vor Evaluation.",
-  "run_id": "s4freq-737bcb82931ca813",
+  "run_id": "s4freq-4b7f4f42e310c304",
   "selected_configuration": {
     "family": "histogram_poisson",
     "l2_regularization": 1.0,

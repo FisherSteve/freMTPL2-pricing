@@ -52,11 +52,10 @@
 in der bestehenden Evaluation.
 \medskip
 
-\textbf{Mehr Komplexität braucht einen Nachweis:}
-Variable Schadenhöhen und synthetische Trainingszeilen liefern
-im jeweiligen Entwicklungsvergleich keinen Nutzen.
+Das konstante Schadenmittel erzielt den kleinsten Entwicklungs-Verlustscore.
+Im CTGAN-Pilot schneiden beide Kontrollen besser ab.
 \source{Kernstudie: reports/s6/results.json; CTGAN-Pilot: reports/o2/report.json.\quad
-Historischer französischer Bestand; kein verwendungsfertiger Markttarif.\quad Stand: 3. November 2026}
+Historischer französischer Bestand; kein verwendungsfertiger Markttarif.\quad Fassung vom 9. November 2026}
 \end{frame}
 
 % 2 / 1:00
@@ -122,22 +121,21 @@ Support und weitere Adjustierung: B6.}
 \begin{columns}[T,onlytextwidth]
 \column{.43\textwidth}
 \textbf{freMTPL2, Entwicklung}\par\medskip
-{\small\GeoTable}\par\medskip
+{\small\GeoTable}\par\smallskip
 \smalltext AB: ländlicher, EF: urbaner.\par
-Frequenzkontrast EF--AB bleibt nach gemeinsamer Mix-/Dauerstandardisierung:
+EF--AB nach Standardisierung mit Vertragsdauer:
 0,0241 [0,0210; 0,0272] Schäden/Jahr.
 \smallskip
 
-Schadenhöhenkontraste enthalten null und reagieren auf Tail und Support.
+Beim Unterschied der Schadenmittel (EF--AB) schließen die Intervalle null ein.
 \column{.54\textwidth}
 \textbf{Was externe Evidenz beiträgt}\par\medskip
 \smalltext
-\textbf{ONISR 2024 [Q2]:} Außerorts liegen 60\,\% der Toten und 47\,\% der Schwerverletzten.
-Anteile nach Unfallort, keine Vertragsraten.\par\smallskip
+\textbf{ONISR 2024 [Q2]:} Auf Außerortsstraßen ohne Autobahnen entfallen 60\,\% der Toten und 47\,\% der geschätzten Schwerverletzten.
+\par\smallskip
 \textbf{Cerema [Q3]:} Nach der 80-km/h-Regel sinken Geschwindigkeit und Mortalität im Straßenvergleich.
 Das stützt Geschwindigkeit als Mechanismus körperlicher Schwere.\par\smallskip
-\textbf{Grenze:} Andere Populationen und Zeiten; Unfallort und Verletzungsschwere erklären
-keine Wohnort-Zahlbeträge. Fahrleistung, Nutzung und Abrechnung bleiben Alternativen.
+Unfallort und Verletzungsschwere unterscheiden sich von Wohnort und versichertem Zahlbetrag.
 \end{columns}
 \takeaway{Der Frequenzkontrast bleibt; seine Ursache ist nicht identifiziert}
 \source{reports/s6a/geo.json, standardized\_with\_duration.json und zugehörige Intervalle; bedingte 95\,\%-Intervalle.
@@ -155,16 +153,16 @@ Originalquellen, Vergleichsdesign und Populationen: B8, Q1--Q3.}
 Modell & Struktur & Welche Frage beantwortet es?\\\midrule
 GLM & Gruppen, Faktoren, log-Dichte; auch Alter--BM-Interaktion & Reichen einfache Relativitäten?\\[5pt]
 GAM & $\eta=\beta_0+z^\top\gamma+\sum_j B_j(x_j)\theta_j$; zweite Differenzenstrafe & Helfen glatte nichtlineare Verläufe?\\[5pt]
-HGB & Poisson-Boosting; 15 oder 31 Endknoten, 300 Iterationen & Was fehlt der additiven Struktur?\\\bottomrule
+HGB & Poisson-Boosting, bis zu 15 oder 31 Endknoten je Baum & Was fehlt der additiven Struktur?\\\bottomrule
 \end{tabularx}
 \medskip
 Alle lernen $N_i/e_i$ mit Gewicht $e_i$; Vorverarbeitung nur im Trainingsfold.
 \source{config/frequency\_protocol.json; src/frequency\_models.py; [M1--M3].
-Ein Boosting-Benchmark mit zwei Einstellungen. GAM: volle S4-Spezifikation, keine Gleichsetzung mit reduziertem Ridge-Spline-GAM.}
+300 Boosting-Iterationen. Das GAM mit zwei Merkmalen nutzt eine andere Strafe (B3).}
 \end{frame}
 
 % 6 / 1:15
-\begin{frame}[t]{Boosting verbessert den Score; Dauer bleibt eine Lücke}
+\begin{frame}[t]{Boosting senkt die Deviance. Die Dauer bleibt wichtig.}
 \smalltext 80\,\% Entwicklung mit fünf OOF-Folds; 20\,\% gemeinsame Evaluation erst nach Auswahl.
 Historisch bereits explorierte Daten: keine externe oder zeitliche Prüfung.\par\medskip
 \begin{columns}[T,onlytextwidth]
@@ -175,7 +173,7 @@ Historisch bereits explorierte Daten: keine externe oder zeitliche Prüfung.\par
 95\,\%-Intervall [0,00618; 0,00965].\par
 GLM enthält im Familienminimum die Alter--BM-Interaktion.
 \column{.47\textwidth}
-\textbf{Frequenz-A/P des HGB}\par\medskip
+\textbf{HGB-Frequenz-A/P (Entwicklungs-OOF)}\par\medskip
 {\small\FrequencyDuration}\par\medskip
 \smalltext A/P = tatsächliche / erwartete Anzahl.\par
 Gesamt fast eins; deutliche Dauerabweichungen trotz unterstützter Gruppen.
@@ -219,21 +217,21 @@ Verlust-A/P: 3,057 bei 7 Tagen--unter 0,1 Jahren, 0,607 ab einem Jahr.}
 \begin{columns}[T,onlytextwidth]
 \column{.51\textwidth}
 {\small\FeatureTable}\par\medskip
-\smalltext Alter + BM: \ReducedGap\,\% hinter der vollständigen OOF-Regel.
+\smalltext Alter + BM: rund 3,58\,\% höhere Deviance als das vollständige Modell.
 BM + Area minus Alter + BM:\par
-0,593 [--0,144; 1,803]; Rang unsicher.
+0,593 [--0,144; 1,803].\par $D_L$: exponierungsgewichtete Tweedie-Deviance der Jahresraten.
 \column{.46\textwidth}
 \smalltext
-\textbf{Zusatzinformation gemessen:}\par
+\textbf{Zusatznutzen von Alter}\par
 Alter neben BM verbessert den Verlustscore um 0,509 [0,115; 1,103].\par\medskip
-\textbf{Überlappung gemessen:}\par
+\textbf{Überlappung von Alter und BM}\par
 Exponierungsgewichtete Alters-BM-Korrelation: \AgeBMRho.\par\medskip
-\textbf{Effektstabilität offen:}\par
-Keine vollständige Refit-/Concurvity-Prüfung; auch Area hat keinen belegten Stabilitätsvorteil.
+\textbf{Stabilität der Einzeleffekte}\par
+Intervalle bei festen Fits erfassen keine Streuung bei erneuter Anpassung. Auch für Area ist die Stabilität offen.
 \end{columns}
 \takeaway{Prognoseleistung, Erklärbarkeit und stabile Einzeleffekte gemeinsam abwägen}
 \source{reports/s6a/scores.json und ablation/\{scores,dependence,bootstrap\_two\_BonusMalus\_gam\}.json.
-Spätere explorative Entwicklungsergänzung, keine erneute Evaluation.
+Explorativer Vergleich auf den Entwicklungs-OOF-Folds.
 500 Vertragsziehungen bei festen Fits; keine globale Optimalität des Merkmalsduos. Vollständiger Vergleich: B9.}
 \end{frame}
 
@@ -272,7 +270,7 @@ Sampling, gemeinsame Unterstützung und Datenschutzgrenzen: B11; Xu et al. [M4].
 Tragfähiger Befund & Nächster notwendiger Nachweis\\\midrule
 Flexible Frequenz verbessert den historischen Score & Zeitliche und externe Prüfung auf einem aktuellen Zielbestand\\[8pt]
 Wenige Merkmale liefern viel Prognoseinformation & Refit-/Effektstabilität, Segmentkalibrierung und gemeinsame Unterstützung\\[8pt]
-Dauer und Tail begrenzen den Schadenbedarf & Fahrleistung, Nutzung, Beginn/Ende, Schaden- und Regulierungsverlauf\\\bottomrule
+Kurze Laufzeiten sind schlecht kalibriert. Großschäden prägen das Schadenmittel. & Fahrleistung, Nutzung, Beginn/Ende, Schaden- und Regulierungsverlauf\\\bottomrule
 \end{tabularx}
 \takeaway{Ein nachvollziehbares Schadenbedarfsmodell ist die Grundlage; der Marktpreis braucht mehr Evidenz}
 \source{reports/s6/results.json; docs/aktuarische\_einordnung.md; reports/s6a/ablation/report.json.
@@ -336,7 +334,7 @@ Für Kalibrierung gilt A/P = Summe beobachtet / Summe prognostiziert; keine zus�
 \textbf{Vollständiges GLM:}
 $\sum_i(e_i\exp\eta_i-N_i\eta_i)/\sum_i e_i+\alpha\|b\|^2/2$;
 Intercept unbestraft. Die Summe der Gewichte normiert den Verlust.\par\medskip
-\textbf{Vollständiges S4-GAM:}
+\textbf{GAM im vollständigen Frequenzvergleich:}
 Poisson-Summe $+\lambda\sum_j\|D_2\theta_j\|^2/2$.
 Kubische B-Splines, 10/20 Basen, $\lambda=1/10$;
 Faktoren unbestraft. Numerische Strafparameter sind nicht mit GLM-$\alpha$ vergleichbar.\par\medskip
@@ -347,7 +345,7 @@ Strafe in derselben Parametrisierung abbilden. $\sum_i e_i f_j(x_{ij})=0$.
 \]
 EDF gelten bedingt auf die gewählte Glättung; Rang des unbestraften Designs
 und positive Definitheit von $H+P$ sind unterschiedliche Prüfungen.\par\medskip
-\textbf{Reduziertes S6a-GAM:} acht uniforme Knoten, kubisch und zentriert;
+\textbf{GAM mit zwei Merkmalen:} acht uniforme Knoten, kubisch und zentriert;
 Ridge $\alpha=10^{-4}$ auf nichtkonstante Koeffizienten, keine $D_2$-Strafe.
 \source{config/frequency\_protocol.json, interpretation\_protocol.json; src/frequency\_models.py, src/interpretation.py.
 Eilers \& Marx (1996), Wood, [M2--M3]. Randfortsetzung konstant; isolierte Effekte bei korrelierten Merkmalen vorsichtig lesen.}
@@ -400,7 +398,7 @@ Ungekappte Hauptanalyse; empirischer Bootstrap kann unbekannte Extremverluste ni
 \begin{frame}[t]{B6 | Altersprofile, Unterstützung und Beobachtung}
 \begin{center}\small\AgeProfileTable\end{center}
 \smalltext Jahresraten bei gesetztem Alter 35/45/55 auf identischen Referenzverträgen;
-S4-Entwicklungsrefits, keine OOF-Gütescores oder Konfidenzbänder.\par\smallskip
+Profile aus Fits auf der vollständigen Entwicklung.\par\smallskip
 291\,234 Verträge, 163\,403,34 Vertragsjahre; Alter 30--59.
 Gemeinsame BM-/Fahrzeugalter-/Kraftstoff-/Regionszellen mit mindestens 100 Vertragsjahren je Altersdekade.
 Kein Nachweis exakten gemeinsamen Supports.\par\smallskip
@@ -444,7 +442,7 @@ Unfallort und körperliche Schwere, keine versicherten Wohnort-Zahlbeträge oder
 Vorher/Nachher mit übrigem Netz als Kontrolle, Referenz 2013--2017,
 Hauptnachperiode Juli 2018--Dezember 2019. Beobachtende Maßnahmenevaluation mit Vergleichsannahmen.
 \href{https://www.cerema.fr/en/actualites/lowering-maximum-authorised-speed-80-kmh-final-assessment}{Originäre Ergebnis- und Methodendarstellung}
-\source{Originalseiten für S8 erneut gelesen am 03.11.2026; sources.json dokumentiert Lesereichweite.
+\source{Abruf der Originalseiten am 03.11.2026. Quellen und verwendete Abschnitte stehen in sources.json.
 Kein verknüpfter Versicherungsnachweis. Nötig: Unfallort, Straßentyp, Kilometer, Fahrer, Personenschaden, Deckung und Regulierungsverlauf.}
 \end{frame}
 

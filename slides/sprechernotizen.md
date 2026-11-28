@@ -1,6 +1,6 @@
 # Sprechernotizen zum Fachvortrag
 
-Die zehn Hauptfolien sind auf **11:40 Minuten Inhalt plus etwa 20–40 Sekunden Übergänge**, insgesamt rund **12 Minuten**, ausgelegt. Die 13 Backups gehören nicht zum Zeitbudget. Die Einschätzung beruht auf dem Folienbudget, der Wortzahl des Sprechtexts und Zeit zum Zeigen der Diagramme; eine tatsächlich gehaltene mündliche Probe wurde nicht durchgeführt. Bei Rückfragen kann Folie 9 auf den Ergebnisabsatz verkürzt werden. Für eine ausführliche Diskussion die Backups erst nach dem Schluss öffnen.
+Für die zehn Hauptfolien sind **11:40 Minuten Sprech- und Abbildungszeit** vorgesehen. Mit 20–40 Sekunden für Übergänge ergibt sich ein Zeitbudget von rund **12 Minuten**. Die Backups sind für Rückfragen vorgesehen. Das Budget ist anhand des Sprechtexts und der Abbildungen geschätzt.
 
 | Folie | Dauer | Kumuliert | Schwerpunkt |
 |---|---:|---:|---|
@@ -18,7 +18,7 @@ Die zehn Hauptfolien sind auf **11:40 Minuten Inhalt plus etwa 20–40 Sekunden 
 ## 1 · Fragestellung
 
 <!-- speech:start -->
-Die Fragestellung ist der erwartete erfasste Schadenaufwand eines Vertrags. Ich zerlege ihn in eine Jahresfrequenz und einen erwarteten Betrag je Schaden. Die beiden Komponenten haben unterschiedliche Einheiten und werden erst je Vertrag miteinander multipliziert. Die Studie prüft, welche zusätzliche Komplexität sich in der Vorhersage auszahlt.
+Wie hoch ist der erwartete Schadenaufwand eines Vertrags? Die Prognose verbindet zwei Größen: die Schadenfrequenz je Vertragsjahr und den erwarteten Betrag je Schaden. Die beiden Komponenten haben unterschiedliche Einheiten und werden erst je Vertrag miteinander multipliziert. Die Studie prüft, welche zusätzliche Komplexität sich in der Vorhersage auszahlt.
 
 Zwei Ergebnisse geben die Richtung vor: Histogramm-Boosting mit konstantem Schadenmittel reduziert die Verlustdeviance in der bestehenden Evaluation um 9,80 Prozent gegenüber einer vollständigen Interceptbasis. Eine variable Schadenhöhe hilft in der Entwicklung dagegen nicht. Auch der spätere Pilot mit synthetischen Trainingszeilen liefert keinen Nutzen. Daraus folgt eine begründete Modellregel für diesen Bestand, aber noch kein verwendungsfertiger Tarif.
 <!-- speech:end -->
@@ -35,7 +35,7 @@ Die Tabelle zeigt, weshalb die Quellenwahl wesentlich ist: CAS und OpenML enthal
 Nullschäden und große Beträge bleiben erhalten. Exponierung wird in Vertragsjahren gemessen. Die Beträge sind historische EUR; teilweise spielen feste Konventionsabrechnungen eine Rolle. Wohnortmerkmale sind keine Unfallorte.
 <!-- speech:end -->
 
-Beleg: `reports/s0/source_comparison.json`, Q1. Nicht behaupten, sämtliche Unfälle oder heutige deutsche Schadenkosten zu modellieren. Bei Detailfragen B8 öffnen.
+Beleg: `reports/s0/source_comparison.json`, Q1. B8 vergleicht den historischen Versicherungsbestand mit den externen Verkehrsdaten.
 
 ## 3 · Altersverlauf und Bestandsmix
 
@@ -56,10 +56,10 @@ Geografisch nimmt die Frequenz von den ländlicheren zu den urbaneren Wohnortgru
 
 Beim Schadenmittel ist die Lage schwächer: Das ländlichere Mittel liegt im Vollbestand höher, aber die Kontraste sind unsicher und reagieren auf große Schäden und die ausgewählte Unterstützung. Eine Geschichte von vielen kleinen Stadtunfällen und schweren Landunfällen wäre damit nicht belegt.
 
-ONISR berichtet für 2024 viele Tote und Schwerverletzte auf Straßen außerorts. Cerema findet nach der 80-km/h-Regel geringere Geschwindigkeiten und Mortalität im Straßenvergleich. Das macht Geschwindigkeit als Mechanismus körperlicher Schwere plausibel. Es überträgt sich aber nicht direkt auf diese Wohnort-Zahlbeträge: Andere Verkehrsteilnehmer, andere Zeiten, Unfallort statt Wohnort und Verletzung statt Versicherungszahlung. Auch die adjustierten Altersprofile identifizieren weder Erfahrung noch den tatsächlichen Unfallfahrer.
+Auf Außerortsstraßen ohne Autobahnen entfallen laut ONISR 60 Prozent der Toten und geschätzt 47 Prozent der Schwerverletzten. Cerema findet nach der 80-km/h-Regel geringere Geschwindigkeiten und Mortalität im Straßenvergleich. Das macht Geschwindigkeit als Mechanismus körperlicher Schwere plausibel. Es überträgt sich aber nicht direkt auf diese Wohnort-Zahlbeträge: Andere Verkehrsteilnehmer, andere Zeiten, Unfallort statt Wohnort und Verletzung statt Versicherungszahlung. Auch die adjustierten Altersprofile identifizieren weder Erfahrung noch den tatsächlichen Unfallfahrer.
 <!-- speech:end -->
 
-Die Schlussfolgerung betrifft die untersuchten groben Mixzellen, nicht sämtliche unbeobachtete Komposition. Q2/Q3 wurden für S8 auf den Originalseiten gelesen; B7 zeigt Support, B8 die externe Methode. ONISR 2012 ist zeitnäher, seine Übersichtsseite enthält widersprüchliche Gesamtzahlen; keine davon wird übernommen. Für kausale Trennung fehlen Unfallort/Straßentyp, Kilometer, Geschwindigkeit, Fahrer, Personenschaden und Regulierungsverlauf.
+Die Schlussfolgerung betrifft die untersuchten groben Mixzellen, nicht sämtliche unbeobachtete Komposition. B7 zeigt die gemeinsam besetzten Gruppen. B8 erläutert die Methoden der externen Quellen. ONISR 2012 ist zeitnäher, seine Übersichtsseite enthält widersprüchliche Gesamtzahlen; keine davon wird übernommen. Für kausale Trennung fehlen Unfallort/Straßentyp, Kilometer, Geschwindigkeit, Fahrer, Personenschaden und Regulierungsverlauf.
 
 ## 5 · Modellklassen
 
@@ -78,31 +78,31 @@ Beleg: `config/frequency_protocol.json`, `src/frequency_models.py`. B1 erläuter
 <!-- speech:start -->
 Die Entwicklung umfasst achtzig Prozent der Verträge mit fünf festen OOF-Folds. Jede Entwicklungsprognose stammt aus einem Modell ohne diesen Vertrag. Erst nach der Modellentscheidung wird die gemeinsame Evaluation geöffnet. Der historische Bestand war früher insgesamt exploriert worden; daraus wird keine externe oder zeitliche Prüfung.
 
-Links verbessert sich die Frequenzdeviance vom GLM über das GAM zum Boosting. Der ausgewählte HGB liegt auch im gepaarten bedingten Intervall vor dem GAM. Das ist Evidenz innerhalb dieses Suchbudgets, keine universelle Rangfolge von Modellklassen.
+Beide Tabellen zeigen Entwicklungs-OOF. Links sinkt die Frequenzdeviance vom GLM über das GAM zum Boosting. Der ausgewählte HGB liegt auch im gepaarten bedingten Intervall vor dem GAM. Das ist Evidenz innerhalb dieses Suchbudgets, keine universelle Rangfolge von Modellklassen.
 
 Rechts wird die Grenze sichtbar: Trotz fast ausgeglichener Gesamtanzahl unterscheiden sich tatsächliche und erwartete Anzahlen deutlich nach Vertragsdauer. Kurze unterstützte Perioden werden unterschätzt, lange überschätzt. Ein Dauerterm könnte diese Abhängigkeit beschreiben, löst ohne Beginn-, Ende- und Nutzungsinformationen aber nicht automatisch die Frage nach einem prospektiven Jahresrisiko.
 <!-- speech:end -->
 
-Belege: S4-Scores, `paired_bootstrap.json`, `segments.json`. Die gezeigten Dauergruppen haben mindestens 500 Vertragsjahre. Die unter sieben Tagen liegenden, viel schwächer unterstützten Gruppen bleiben in den Originaltabellen. Intervalle halten die Vorhersagen fest und enthalten keine neue Auswahl oder Refitstreuung.
+Belege: Scores des Frequenzvergleichs, `paired_bootstrap.json`, `segments.json`. Die gezeigten Dauergruppen haben mindestens 500 Vertragsjahre. Die unter sieben Tagen liegenden, viel schwächer unterstützten Gruppen bleiben in den Originaltabellen. Intervalle halten die Vorhersagen fest und enthalten keine neue Auswahl oder Refitstreuung.
 
 ## 7 · Schadenhöhe und Verlustziel
 
 <!-- speech:start -->
 Für die Schadenhöhe werden einzelne positive Trainingsschadenzeilen verwendet, jeweils mit Gewicht eins. Verglichen werden arithmetisches Mittel, Gamma-GLM und ein Logmodell mit Trainings-Smearing. Dieselbe Regel prognostiziert anschließend jeden Vertrag, auch wenn er später schadenfrei bleibt.
 
-In der Entwicklung erzielt das konstante Mittel den besten gemeinsamen Verlustscore. Gamma und Smearing sind in der Evaluation geringfügig besser, aber die gepaarten Differenzintervalle enthalten null. Die vorher festgelegte Auswahl bleibt deshalb bestehen. Gamma verbessert dort den separaten Schaden-Score; das ist kein allgemeines Argument gegen Merkmalsmodelle der Schadenhöhe.
+In der Entwicklung erzielt das konstante Mittel den besten gemeinsamen Verlustscore. Gamma und Smearing sind in der Evaluation geringfügig besser, aber die gepaarten Differenzintervalle enthalten null. Die Wahl stammt aus der Entwicklung. Die Intervalle zeigen, wie unsicher die kleinen Unterschiede in der Evaluation sind. Gamma verbessert dort den separaten Schaden-Score; das ist kein allgemeines Argument gegen Merkmalsmodelle der Schadenhöhe.
 
 Das gewählte Produkt unterschätzt den aggregierten Jahresbedarf etwas. Zudem trägt ein einziger Entwicklungsschaden 8,58 Prozent der Verlustsumme. Das erklärt die Vorsicht bei Schadenmittelwerten und Unsicherheit. Aggregiert werden erwartete Vertragsbeträge, also Exponierung mal Frequenz mal Schadenhöhe, erst danach wird durch die Gesamtexponierung geteilt.
 <!-- speech:end -->
 
-Belege: S5-Entwicklungs-/Evaluationsscores, `evaluation_bootstrap.json`, gepinnte Tail-Tabelle. Der Score hat feste Power 1,5 und ist kein Eurofehler. B4 zeigt log(Y)-Smearing, B5 Produktannahme/Tail. Die Verlust-A/P-Dauerwerte 3,057 beziehungsweise 0,607 stehen in der Originaltabelle und in der Präsentations-Evidenz als `LossDuration`.
+Belege: Verlustscores aus Entwicklung und Evaluation, `evaluation_bootstrap.json`, gepinnte Tail-Tabelle. Der Score hat feste Power 1,5 und ist kein Eurofehler. B4 zeigt log(Y)-Smearing, B5 Produktannahme/Tail. Die Verlust-A/P-Dauerwerte 3,057 beziehungsweise 0,607 stehen in der Originaltabelle und in der Präsentations-Evidenz als `LossDuration`.
 
 ## 8 · Merkmalswahl
 
 <!-- speech:start -->
-Der spätere reduzierte Vergleich ist explorativ. Ursprünglich stand Alter in jedem Paar fest; die Ergänzung prüft auch Einzelmerkmale und Bonus-Malus plus Area. Alle Regeln verwenden dieselben Entwicklungsfolds und das Trainingsclaim-Mittel.
+Der spätere reduzierte Vergleich ist explorativ. Ursprünglich stand Alter in jedem Paar fest; die Ergänzung prüft auch Einzelmerkmale und Bonus-Malus plus Area. Alle reduzierten Regeln verwenden dieselben Entwicklungs-OOF-Folds und pro Fold dasselbe arithmetische Mittel der positiven Trainingsbeträge.
 
-Alter plus BM hat im untersuchten Kreis das kleinste Punktergebnis, liegt aber gut dreieinhalb Prozent hinter der vollständigen Regel. Der Abstand zu BM plus Area ist im bedingten Intervall nicht eindeutig getrennt. Ebenso unsicher bleibt die Trennung von reduziertem GLM und GAM.
+Alter plus Bonus-Malus erreicht den kleinsten Score unter den reduzierten Modellen. Seine Deviance liegt gut dreieinhalb Prozent über der des vollständigen Modells. Der Abstand zu BM plus Area ist im bedingten Intervall nicht eindeutig getrennt. Ebenso unsicher bleibt die Trennung von reduziertem GLM und GAM.
 
 Alter und BM sind deutlich abhängig. Das macht Alter nicht vollständig redundant: Neben BM verbessert es den Verlustscore messbar im bedingten Vergleich. Daraus folgt aber keine stabile Aufteilung des Risikos in zwei separat interpretierbare Effekte. Genau dafür fehlen Refit- und Concurvity-Diagnostik. Ein möglicher Vorteil leichter erklärbarer oder weniger überlappender Merkmale muss gegen Prognoseleistung und Effektstabilität abgewogen werden. Auch für Area ist ein Stabilitätsvorteil bislang nicht nachgewiesen.
 <!-- speech:end -->
@@ -114,7 +114,7 @@ Belege: `reports/s6a/scores.json`, `ablation/scores.json`, `dependence.json`, `b
 <!-- speech:start -->
 Der CTGAN-Pilot fragt, ob zusätzliche synthetische Zeilen bei begrenzter realer Trainingsmenge helfen. Pro bestehendem Fold werden dieselben zwanzigtausend realen Trainingsverträge verwendet. Verglichen werden real-only, zusätzliche gewöhnliche Bootstrap-Zeilen und CTGAN, mit drei Seeds und zwei Zusatzratios. Bewertet wird ausschließlich auf realen OOF-Verträgen.
 
-Alle gezeigten Differenzen sind positiv: Jede der sechs CTGAN-Varianten liegt hinter beiden Kontrollen. Gegenüber real-only steigen die Deviances um 0,37 bis 3,06 Prozent. Für diesen Pilot wird die Augmentation verworfen.
+Alle gezeigten Differenzen sind positiv: Jede der sechs CTGAN-Varianten liegt hinter beiden Kontrollen. Gegenüber real-only steigen die Deviances um 0,37 bis 3,06 Prozent. Unter diesen Bedingungen hat CTGAN die Prognose verschlechtert.
 
 Das begrenzte 30-Epochen-Experiment widerlegt CTGAN nicht allgemein und untersucht keine Augmentation des vollständigen Bestands. Die Intervalle halten die Vorhersagen fest; Seed- und Generatorstreuung sind darin nicht enthalten. Zusätzliche Zeilen schaffen weder unabhängige Schadenerfahrung noch eine Datenschutzgarantie.
 <!-- speech:end -->
@@ -137,12 +137,12 @@ Der Schadenbedarf ist schließlich nur eine Grundlage des Preises. Kosten, Kapit
 |---|---|---|
 | B1 | Weshalb Exponierung als Gewicht? | Dieselben parameterabhängigen Poisson-Terme wie beim log(e)-Offset. Jahresrate und Periodenerwartung unterscheiden. Unbestrafte Interceptbalance gilt im Training. `src/frequency_models.py`, Paper Abschnitte 3–4. |
 | B2 | Welcher Score? | Poisson je Vertragsjahr; beim Verlust exponierungsgewichtete Jahresraten-Tweedie-Deviance mit p=1,5. Periodenscore ist anders gewichtet. `src/metrics.py`, `src/severity.py`. |
-| B3 | Sind die GAMs gleich? | Nein: vollständiges S4-GAM mit D2-Strafe auf Poisson-Summe, reduziertes S6a-GAM mit Ridge auf normiertem Verlust. Zentrierung und EDF bedingt auf Glättung erläutern. Protokolle und Paper Abschnitt 5. |
+| B3 | Sind die GAMs gleich? | Nein: GAM des vollständigen Frequenzvergleichs mit D2-Strafe auf Poisson-Summe, GAM mit zwei Merkmalen mit Ridge auf normiertem Verlust. Zentrierung und EDF bedingt auf Glättung erläutern. Protokolle und Paper Abschnitt 5. |
 | B4 | Warum nicht exp(log-Prognose)? | Der arithmetische Mittelwert benötigt Rücktransformation. Tatsächlich log(Y), globaler Trainings-Smearingfaktor, kein minus eins. Claim-Zeilen mit Gewicht eins. `src/severity_models.py`. |
 | B5 | Warum darf man multiplizieren? | Hinreichend ist E[S\|N,x,e]=N m(x) bei endlichen Mitteln. Erst Vertragsprodukte, dann Summen; eine Kappung ändert das erwartete Ziel. Paper Abschnitt 8. |
-| B6 | Ist der mittlere Altersanstieg adjustiert? | Auf gemeinsamer grober Unterstützung bleiben die Modellprofile nicht monoton; unterschiedliche Referenzpopulationen nicht direkt subtrahieren. Keine Refitbänder und kein lokalisierter Gipfel. S6a-Altersprofile und gepinnte S3-Zellen. |
-| B7 | Erklärt Dauer den geografischen Unterschied? | Nicht isoliert bestimmbar: andere unterstützte Populationen, positiv bleibende Frequenzkontraste, tailabhängige Schadenhöhe. S6a-Standardisierungen und Intervalle. |
-| B8 | Was genau stützt ONISR/Cerema? | Körperliche Schwere und Geschwindigkeit auf Straßen; keine verknüpften Wohnort-Vertragszahlungen. Originalseiten Q1–Q3, Abruf 03.11.2026; keine vollständige ONISR-Berichtlektüre behaupten. |
+| B6 | Ist der mittlere Altersanstieg adjustiert? | Auf gemeinsamer grober Unterstützung bleiben die Modellprofile nicht monoton; unterschiedliche Referenzpopulationen nicht direkt subtrahieren. Keine Refitbänder und kein lokalisierter Gipfel. Modellierte Altersprofile und Zellen der Bonus-Malus-Standardisierung. |
+| B7 | Erklärt Dauer den geografischen Unterschied? | Nicht isoliert bestimmbar: andere unterstützte Populationen, positiv bleibende Frequenzkontraste, tailabhängige Schadenhöhe. Geografische Standardisierungen und ihre Intervalle. |
+| B8 | Was genau stützt ONISR/Cerema? | Körperliche Schwere und Geschwindigkeit auf Straßen; keine verknüpften Wohnort-Vertragszahlungen. Originalseiten Q1–Q3, Abruf 03.11.2026. |
 | B9 | Sind Dummies weitere Merkmale? | Es zählen Ursprungsmerkmale. Encoder verändern die Spaltenzahl, nicht die deklarierte Risikomerkmalszahl. Reduzierte Prognose, Überlappung und fehlende Effektstabilität getrennt beurteilen. |
 | B10 | Wie belastbar sind die Intervalle? | Ganze Verträge gepaart, Vorhersagen fest; bei O2 Delta-Methode statt Bootstrap. Kein Refit, keine Auswahlkorrektur, keine unbekannten Haushalte oder neuen Extremverluste. |
 | B11 | Warum schlechte synthetische Zeilen? | Die gemeinsame Verteilung zeigt Schwächen, aber die Diagnose identifiziert keine alleinige Ursache des Scoreverlusts. Samplingadapter und Ablehnung sind dokumentiert; keine Datenschutzprüfung. |

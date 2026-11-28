@@ -21,9 +21,9 @@ Erforderlich sind Python 3.12 (nur Standardbibliothek), Git mit Referenzhistorie
 
 ## Zahlen und Quellen
 
-- [evidence.json](evidence.json) enthält Eingabehashes mit Herkunft, Zahlenmakros, Tabellen- und Diagrammwerte sowie Populationen, Einheiten und Unsicherheit je Hauptfolie. Die S6-Kennzahlen werden zusätzlich gegen S4-/S5-Originalscoredateien abgeglichen.
+- [evidence.json](evidence.json) enthält Eingabehashes mit Herkunft, Zahlenmakros, Tabellen- und Diagrammwerte sowie Populationen, Einheiten und Unsicherheit je Hauptfolie. Die Kernkennzahlen werden mit den ursprünglichen Scoredateien für Frequenz und Verlust abgeglichen.
 - [sources.json](sources.json) beschreibt die für diesen Vortrag gelesenen Originalseiten von CASdatasets, ONISR und Cerema und die Grenzen ihrer Übertragung. Methodische Literatur mit vollständigen Angaben steht in [paper/literatur.bib](../paper/literatur.bib) und im [Begleitpaper](../paper/begleitpaper.pdf).
-- Die S3-Eingänge werden ausdrücklich aus Git-Commit `a44c7e91c481fab9312af66bdc08cb96ffd1ab85` gelesen. Dadurch ändern lokale Replays mit anderen Metadaten die Herkunft nicht. Die übrigen Eingänge stammen aus dem Checkout. Ein flacher Clone benötigt die Referenzhistorie.
+- Die Aggregate der deskriptiven Bestandsanalyse werden ausdrücklich aus Git-Commit `a44c7e91c481fab9312af66bdc08cb96ffd1ab85` gelesen. Dadurch ändern lokale Replays mit anderen Metadaten die Herkunft nicht. Die übrigen Eingänge stammen aus dem Checkout. Ein flacher Clone benötigt die Referenzhistorie.
 - Diagramme sind native PGFPlots-Darstellungen aus [Altersdaten](age.dat), [BM-Standardisierung](bm.dat) und [CTGAN-Differenzen](augmentation.dat). Werte, Achsen und asymmetrische Intervalle stammen aus den aggregierten Berichten, ohne erneute Schätzung.
 
 Die Intervalle gelten bei festen Vorhersagen beziehungsweise festgehaltener Unterstützung. Refit-, Auswahl-, Generator- und unbekannte Haushaltsunsicherheit sowie bisher unbeobachtete Extremverluste sind nicht vollständig erfasst. Es fehlt eine externe, zeitliche und deutsche Zielbestandsvalidierung. Der Vortrag begründet keinen unmittelbar verwendbaren Markttarif.

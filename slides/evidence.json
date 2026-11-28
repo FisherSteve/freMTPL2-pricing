@@ -197,11 +197,11 @@
       "origin": "checkout"
     },
     "slides/fachvortrag.tex": {
-      "sha256": "5216b2b88d00efbff3b33564e346cbfa49f3c612b18725446c36f4060f8b3d35",
+      "sha256": "0313cf5543263db4c6c5b2965db482605053bc9913d163cf49e735a2caa2e92e",
       "origin": "checkout"
     },
     "slides/sprechernotizen.md": {
-      "sha256": "f0790f9b2b67ec14e459d8ec0bec165cf11aff0a116104dbd4ed6171bdef78be",
+      "sha256": "c967a05b8a573d9c761233fac3a6a57f8a64a0e2e3a0288887ad824cb6ebd672",
       "origin": "checkout"
     },
     "src/frequency_models.py": {
@@ -229,7 +229,7 @@
       "origin": "checkout"
     },
     "paper/begleitpaper.tex": {
-      "sha256": "e2aad99888c54e7b763c3b6c112e0df6fb1884f14420fef7e4a986cc1bc4b760",
+      "sha256": "a38c99ca6a282242454b89984c9396378178d594d9d920adaf953c74bba6cd9b",
       "origin": "checkout"
     },
     "paper/literatur.bib": {
