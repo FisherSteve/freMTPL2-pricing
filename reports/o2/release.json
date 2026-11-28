@@ -3,8 +3,8 @@
   "evaluation_used": false,
   "exploratory": true,
   "files_sha256": {
-    ".gitattributes": "eda085b210162dde1966bd962b6e66383ef9756514f674cd092406742a3f47d7",
-    "README.md": "0e5dc541e89bb9dcd493d5db87152eb8168a0162b47e2d93d65160aa20299e55",
+    ".gitattributes": "9d02f278d7d41d855c13370f8cf854ef1bf9f0045fd008b9cebd9db3449d305c",
+    "README.md": "9ac9e0994eca2e610f0845346638ee043c43520a694217dbc63e6dc4633cb838",
     "config/augmentation_protocol.json": "d6ef4bc506d6a3ba3e6acc350f6a03965e343c913ea297f95653f424659d7265",
     "docs/reproduktion.md": "a89d3883c07bf497397be8711bebf3e578ec17b8b5621b943403693fa915c1ef",
     "docs/synthetische_trainingsdaten.md": "5aa054444b080f601bf82c54127db811d5a12808f78e46ebfd3ecd7d736d912a",

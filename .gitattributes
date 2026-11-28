@@ -60,8 +60,6 @@
 /docs/reproduktion.md text eol=lf
 /docs/ergebnisse.md text eol=lf
 /reports/s6/*.json text eol=lf
-/figures/README.md text eol=lf
-/reports/figs/README.md text eol=lf
 
 # Reduced tariffs and actuarial interpretation: retain exact evidence bytes.
 /src/interpretation.py text eol=lf
@@ -93,3 +91,12 @@
 /docs/synthetische_trainingsdaten.md text eol=lf
 /reports/o2/*.json text eol=lf
 /notebooks/07_synthetic_augmentation.ipynb text eol=lf
+
+# Beamer talk: stable aggregate inputs, sources and PDF bytes.
+/scripts/build_slides.py text eol=lf
+/slides/*.tex text eol=lf
+/slides/*.json text eol=lf
+/slides/*.dat text eol=lf
+/slides/*.md text eol=lf
+/slides/.gitignore text eol=lf
+/slides/*.pdf binary

@@ -1,6 +1,6 @@
 __pycache__/
 .venv/
-.venv-s0/
+.venv-*/
 .ipynb_checkpoints/
 .DS_Store
 .vscode/
@@ -14,3 +14,11 @@ models/
 # Local historical brief and presentation; not authorized for publication.
 /files/
 
+
+# Local planning and credentials
+/SPRINT_PLAN.md
+.env
+.env.*
+!.env.example
+*.pem
+*.key

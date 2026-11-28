@@ -1,4 +1,4 @@
-# Ausführbare Analyse und historische Notebooks
+# Notebooks ausführen
 
 [07_synthetic_augmentation.ipynb](07_synthetic_augmentation.ipynb) zeigt den optionalen CTGAN-Pilot mit gespeicherten Ergebnissen und einer Abbildung. Es liest ausschließlich vorhandene aggregierte Entwicklungsresultate; ein Notebookaufruf trainiert keine Generatoren oder Modelle. Die [Auswertung](../docs/synthetische_trainingsdaten.md) erklärt die begrenzte Trainingsmenge, Kontrollen, Samplingkorrektur und Unsicherheit. Die optionale Umgebung und die vollständigen Befehle stehen dort gesondert, da der Pilot nicht zum ursprünglichen Kernvergleich gehört.
 
@@ -50,8 +50,6 @@ Der erste Modellaufruf registriert die Spezifikation vor allen Portfoliofits und
 ```
 
 Vor dem zweiten Modellbefehl müssen Entwicklungsentscheidung und Refits feststehen. Die feste Tweedie-Power 1,5 und der exponierungsgewichtete Jahresratenscore werden nicht aus der Evaluation ausgewählt. Der getrennte Periodenscore hat eine andere Exponierungsskalierung. [Schadenhöhe, Produktannahme, Ergebnisse und Grenzen](../docs/schadenhoehe_risikopraemie.md) erläutern, warum die unverändert gewählte konstante Schadenhöhe trotz kleinerer einzelner Evaluationsscores anderer Modelle beibehalten wird und weshalb die Verlustkalibrierung keinen unmittelbar verwendbaren Tarif begründet.
-
-Die vier ursprünglichen Notebooks liegen bytegetreu in [legacy/](legacy/). Ihre gespeicherten Ergebnisse, alten Datenpfade und Abhängigkeiten dokumentieren die frühere Analyse. Sie gehören nicht zum aktuellen ausführbaren Ablauf und belegen keine korrigierte Modellgüte. Der neue Datenstand ist von ihren Ergebnissen getrennt. Das Ausführungswerkzeug lehnt diese historischen Dateien ausdrücklich ab.
 
 [06_actuarial_interpretation.ipynb](06_actuarial_interpretation.ipynb) ergänzt den begrenzten Zwei-Merkmale-Vergleich und die aktuarische Interpretation mit gespeicherten Ergebnissen. Vier Merkmalskombinationen werden als GLM und additives Spline-GAM auf denselben Entwicklungs-OOF-Folds verglichen; die Schadenhöhe bleibt ein Trainingsclaim-Mittel. Das Notebook zeigt Geografie-/Altersmuster, Tail-Einfluss, gemeinsame Unterstützung mit und ohne Dauergruppen, bedingte Intervalle, Segmentkalibrierung und Kostenbeispiele. Die [Einordnung](../docs/aktuarische_einordnung.md) trennt Befunde, externe Mechanismusevidenz und offene Kausalfragen. Nach der Kernanalyse folgen `python -m src.interpretation`, `python scripts/s6a_diagnostics.py` und `python scripts/verify_interpretation.py`; danach kann das Notebook erneut ausgeführt werden. Der dort dokumentierte explizite Cache-Befehl wurde für die Wiederaufnahme nach der Diagnosereparatur verwendet. Das Notebook selbst passt keine Modelle an.
 

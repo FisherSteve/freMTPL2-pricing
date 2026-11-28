@@ -39,9 +39,9 @@
         "split": "str"
       },
       "filename": "oof_predictions.parquet",
-      "logical_csv_sha256": "63167dbe44237803cff379aa853d4276bfb31a3dfee8cb672a1b576ce3e27465",
+      "logical_csv_sha256": "0cb21f1fdc25da82b28475fa8316c53336db4c28f0b731d04ac15fd6fc199de7",
       "rows": 542392,
-      "sha256": "0e1eab91e1b0b9b36d776a7bc2d19905e0f608dda3b0dc3ba6b0e914c07ab2e8"
+      "sha256": "47d3b071e207dd7c185c40b63aa5bc5ea91d571685d182f1c7314550b681f443"
     }
   },
   "baseline_concentration_caveat": "Fünf getrennte Trainingsraten liefern echte OOF-Vorhersagen. Ihre gepoolte Konzentrationskurve kann durch die Falteneinteilung von null abweichen und ist kein Beleg für diskriminierende Exponierungsmerkmale.",
@@ -148,20 +148,20 @@
     "metrics_sha256": "7cd350de64f838a27cbde7fade73f20160578dbc7cd6ff8c2c16ed8d321e86bb",
     "model_id": "exposure_intercept_v1",
     "model_parameters": {},
-    "preparation_id": "s1-cb931cb73e410280",
+    "preparation_id": "s1-6b71086d8adc0e3c",
     "protocol_sha256": "52b950d5a2963bee76d9867cd9849f1a226184fdbbd4735ed374b2d8dd398d7b",
     "runner_sha256": "680557fa40bbe2115ba45db0148112de4cb0cfa5bda739b71a2c277796832932",
     "software": {
       "numpy": "2.3.5",
       "pandas": "3.0.1",
-      "python": "3.12.14",
+      "python": "3.12.10",
       "scikit-learn": "1.9.1"
     },
     "split_id": "s2split-fe11d414168572dd"
   },
   "model_id": "exposure_intercept_v1",
   "protocol_sha256_at_split_freeze": "52b950d5a2963bee76d9867cd9849f1a226184fdbbd4735ed374b2d8dd398d7b",
-  "run_id": "s2oof-743562bdcce0c506",
+  "run_id": "s2oof-14926014621c9ba1",
   "scope": "Echte OOF-Vorhersagen des Exponierungs-Basismodells auf allen Entwicklungsverträgen; kein Modellvergleich und keine Evaluation.",
   "source_id": "cas-744e13a80283a07a",
   "split_id": "s2split-fe11d414168572dd",

@@ -31,7 +31,7 @@ Die ursprünglichen Entwicklungsnachweise verwenden CPython 3.12.14: Vorbereitun
 
 Das [kleine Ergebnis-JSON](../reports/s6/results.json) und die daraus [erzeugte Tabelle](ergebnisse.md) enthalten Einheiten und die Hashes ihrer verwendeten Nachweise. `scripts/build_results.py` prüft die unveränderte Entscheidungskette. Mit lokalen Ergebnissen prüft es auch den JSON-Spiegel gegen die verifizierte aggregierte Parquet-Tabelle; ohne lokale Analysecaches verwendet es die veröffentlichte Ausführungsevidenz. `--check` meldet veraltete Ausgaben. So können weitere Darstellungen dieselben berechneten Werte verwenden.
 
-Aktuelle Abbildungen stehen unter `reports/s3/figures`, `reports/s4/figures` und `reports/s5/figures`. Die Verzeichnisse `figures/` und `reports/figs/` enthalten ausdrücklich historische Bilder. Alte Notebookausgaben und Kennzahlen dienen nicht als Nachweis korrigierter Modellgüte.
+Aktuelle Abbildungen stehen unter `reports/s3/figures`, `reports/s4/figures` und `reports/s5/figures`. Historische Notebooks und Abbildungen wurden aus der Weitergabe entfernt; die dokumentierte frühere Exploration bleibt eine Grenze der Validierung.
 
 ## Entscheidungen, die die Interpretation bestimmen
 
